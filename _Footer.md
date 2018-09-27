@@ -1,0 +1,2 @@
+<p data-height="265" data-theme-id="dark" data-slug-hash="yzQyMp" data-default-tab="html,result" data-user="johnnycopes" data-pen-title="Monopoly board" class="codepen">See the Pen <a href="https://codepen.io/johnnycopes/pen/yzQyMp/">Monopoly board</a> by John Coppola (<a href="https://codepen.io/johnnycopes">@johnnycopes</a>) on <a href="https://codepen.io">CodePen</a>.</p>
+<script async src="https://static.codepen.io/assets/embed/ei.js"></script>
